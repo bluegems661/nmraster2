@@ -1,0 +1,1 @@
+The issue is likely in the DFS connected components clustering. With 10 peaks and loose tolerances, it might be creating one giant cluster which causes issues downstream in BP.

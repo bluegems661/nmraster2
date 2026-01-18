@@ -1,0 +1,18 @@
+[package]
+name = "nmraster-inference"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Factor graph and belief propagation engine for NMR assignment"
+
+[dependencies]
+nmraster-core = { path = "../nmraster-core" }
+nmraster-statistics = { path = "../nmraster-statistics" }
+nmraster-experiments = { path = "../nmraster-experiments" }
+thiserror.workspace = true
+serde.workspace = true
+ndarray.workspace = true
+sprs = "0.11"  # Sparse matrix library
+pathfinding = "4"  # For Hungarian algorithm (linear assignment problem)
+rayon = "1.10"  # Parallel computation

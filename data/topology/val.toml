@@ -1,0 +1,127 @@
+# Valine (V) - Branched aliphatic sidechain
+
+[amino_acid]
+code = "VAL"
+three_letter = "Val"
+one_letter = "V"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HA"
+element = "H"
+attached_to = "CA"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Sidechain
+[[atoms]]
+name = "CB"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HB"
+element = "H"
+attached_to = "CB"
+
+# Stereospecific gamma carbons
+[[atoms]]
+name = "CG1"
+element = "C"
+hybridization = "sp3"
+stereo_partner = "CG2"
+
+[[atoms]]
+name = "CG2"
+element = "C"
+hybridization = "sp3"
+stereo_partner = "CG1"
+
+# Methyl hydrogens
+[[atoms]]
+name = "HG1%"
+element = "H"
+attached_to = "CG1"
+equivalent_group = "HG1"
+multiplicity = 3
+equivalent_atoms = ["HG11", "HG12", "HG13"]
+
+[[atoms]]
+name = "HG2%"
+element = "H"
+attached_to = "CG2"
+equivalent_group = "HG2"
+multiplicity = 3
+equivalent_atoms = ["HG21", "HG22", "HG23"]
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "CB"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "CG1"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "CG2"
+
+[[bonds]]
+atom1 = "CG1"
+atom2 = "HG1%"
+
+[[bonds]]
+atom1 = "CG2"
+atom2 = "HG2%"
+
+# Chi angles
+[[chi_angles]]
+name = "chi1"
+atoms = ["N", "CA", "CB", "CG1"]

@@ -1,0 +1,156 @@
+# Isoleucine (I) - Branched aliphatic sidechain
+
+[amino_acid]
+code = "ILE"
+three_letter = "Ile"
+one_letter = "I"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HA"
+element = "H"
+attached_to = "CA"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Sidechain
+[[atoms]]
+name = "CB"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HB"
+element = "H"
+attached_to = "CB"
+
+[[atoms]]
+name = "CG1"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HG12"
+element = "H"
+attached_to = "CG1"
+stereo_partner = "HG13"
+
+[[atoms]]
+name = "HG13"
+element = "H"
+attached_to = "CG1"
+stereo_partner = "HG12"
+
+[[atoms]]
+name = "CG2"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HG2%"
+element = "H"
+attached_to = "CG2"
+equivalent_group = "HG2"
+multiplicity = 3
+equivalent_atoms = ["HG21", "HG22", "HG23"]
+
+[[atoms]]
+name = "CD1"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HD1%"
+element = "H"
+attached_to = "CD1"
+equivalent_group = "HD1"
+multiplicity = 3
+equivalent_atoms = ["HD11", "HD12", "HD13"]
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "CB"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "CG1"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "CG2"
+
+[[bonds]]
+atom1 = "CG1"
+atom2 = "HG12"
+
+[[bonds]]
+atom1 = "CG1"
+atom2 = "HG13"
+
+[[bonds]]
+atom1 = "CG1"
+atom2 = "CD1"
+
+[[bonds]]
+atom1 = "CG2"
+atom2 = "HG2%"
+
+[[bonds]]
+atom1 = "CD1"
+atom2 = "HD1%"
+
+# Chi angles
+[[chi_angles]]
+name = "chi1"
+atoms = ["N", "CA", "CB", "CG1"]
+
+[[chi_angles]]
+name = "chi2"
+atoms = ["CA", "CB", "CG1", "CD1"]

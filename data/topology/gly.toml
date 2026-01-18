@@ -1,0 +1,69 @@
+# Glycine (G) - Simplest amino acid, no sidechain
+
+[amino_acid]
+code = "GLY"
+three_letter = "Gly"
+one_letter = "G"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+# Glycine has two HA protons (prochiral)
+[[atoms]]
+name = "HA2"
+element = "H"
+attached_to = "CA"
+stereo_partner = "HA3"
+
+[[atoms]]
+name = "HA3"
+element = "H"
+attached_to = "CA"
+stereo_partner = "HA2"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA2"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA3"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"

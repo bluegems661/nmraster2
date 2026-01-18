@@ -1,0 +1,33 @@
+# 3D HN(CO)CA - Inter-residue CA only (through carbonyl)
+
+[experiment]
+name = "HN(CO)CA"
+full_name = "3D HN(CO)CA"
+minimum_labeling = "N15C13"
+
+[[dimensions]]
+index = 0
+nucleus = "H"
+isotope = 1
+atom_selection = { specific = ["H"] }
+residue_offset = "intra"
+transfer_type = "onebond"
+
+[[dimensions]]
+index = 1
+nucleus = "N"
+isotope = 15
+atom_selection = { specific = ["N"] }
+residue_offset = "intra"
+transfer_type = "onebond"
+
+[[dimensions]]
+index = 2
+nucleus = "C"
+isotope = 13
+atom_selection = { specific = ["CA"] }
+residue_offset = "inter"
+transfer_type = "relay"
+
+[magnetization_pathway]
+steps = ["H", "N", "C", "CA", "C", "N", "H"]

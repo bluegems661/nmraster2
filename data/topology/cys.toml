@@ -1,0 +1,109 @@
+# Cysteine (C) - Thiol sidechain
+
+[amino_acid]
+code = "CYS"
+three_letter = "Cys"
+one_letter = "C"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HA"
+element = "H"
+attached_to = "CA"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Sidechain
+[[atoms]]
+name = "CB"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HB2"
+element = "H"
+attached_to = "CB"
+stereo_partner = "HB3"
+
+[[atoms]]
+name = "HB3"
+element = "H"
+attached_to = "CB"
+stereo_partner = "HB2"
+
+[[atoms]]
+name = "SG"
+element = "S"
+
+[[atoms]]
+name = "HG"
+element = "H"
+attached_to = "SG"
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "CB"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB2"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB3"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "SG"
+
+[[bonds]]
+atom1 = "SG"
+atom2 = "HG"
+
+# Chi angles
+[[chi_angles]]
+name = "chi1"
+atoms = ["N", "CA", "CB", "SG"]

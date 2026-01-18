@@ -1,0 +1,391 @@
+data_nmraster_assignment
+
+save_nef_molecular_system
+    _nef_molecular_system.sf_category nef_molecular_system
+    _nef_molecular_system.sf_framecode nef_molecular_system
+
+    loop_
+        _nef_sequence.index
+        _nef_sequence.chain_code
+        _nef_sequence.sequence_code
+        _nef_sequence.residue_name
+        _nef_sequence.linking
+        _nef_sequence.residue_variant
+
+        1 A 1 MET start '.'
+        2 A 2 GLN middle '.'
+        3 A 3 ILE middle '.'
+        4 A 4 PHE middle '.'
+        5 A 5 VAL middle '.'
+        6 A 6 LYS middle '.'
+        7 A 7 THR middle '.'
+        8 A 8 LEU middle '.'
+        9 A 9 THR middle '.'
+        10 A 10 GLY middle '.'
+        11 A 11 LYS middle '.'
+        12 A 12 THR middle '.'
+        13 A 13 ILE middle '.'
+        14 A 14 THR middle '.'
+        15 A 15 LEU middle '.'
+        16 A 16 GLU middle '.'
+        17 A 17 VAL middle '.'
+        18 A 18 GLU middle '.'
+        19 A 19 PRO middle '.'
+        20 A 20 SER middle '.'
+        21 A 21 ASP middle '.'
+        22 A 22 THR middle '.'
+        23 A 23 ILE middle '.'
+        24 A 24 GLU middle '.'
+        25 A 25 ASN middle '.'
+        26 A 26 VAL middle '.'
+        27 A 27 LYS middle '.'
+        28 A 28 ALA middle '.'
+        29 A 29 LYS middle '.'
+        30 A 30 ILE middle '.'
+        31 A 31 GLN middle '.'
+        32 A 32 ASP middle '.'
+        33 A 33 LYS middle '.'
+        34 A 34 GLU middle '.'
+        35 A 35 GLY middle '.'
+        36 A 36 ILE middle '.'
+        37 A 37 PRO middle '.'
+        38 A 38 PRO middle '.'
+        39 A 39 ASP middle '.'
+        40 A 40 GLN middle '.'
+        41 A 41 GLN middle '.'
+        42 A 42 ARG middle '.'
+        43 A 43 LEU middle '.'
+        44 A 44 ILE middle '.'
+        45 A 45 PHE middle '.'
+        46 A 46 ALA middle '.'
+        47 A 47 GLY middle '.'
+        48 A 48 LYS middle '.'
+        49 A 49 GLN middle '.'
+        50 A 50 LEU middle '.'
+        51 A 51 GLU middle '.'
+        52 A 52 ASP middle '.'
+        53 A 53 GLY middle '.'
+        54 A 54 ARG middle '.'
+        55 A 55 THR middle '.'
+        56 A 56 LEU middle '.'
+        57 A 57 SER middle '.'
+        58 A 58 ASP middle '.'
+        59 A 59 TYR middle '.'
+        60 A 60 ASN middle '.'
+        61 A 61 ILE middle '.'
+        62 A 62 GLN middle '.'
+        63 A 63 LYS middle '.'
+        64 A 64 GLU middle '.'
+        65 A 65 SER middle '.'
+        66 A 66 THR middle '.'
+        67 A 67 LEU middle '.'
+        68 A 68 HIS middle '.'
+        69 A 69 LEU middle '.'
+        70 A 70 VAL middle '.'
+        71 A 71 LEU middle '.'
+        72 A 72 ARG middle '.'
+        73 A 73 LEU middle '.'
+        74 A 74 ARG middle '.'
+        75 A 75 GLY middle '.'
+        76 A 76 GLY end '.'
+    stop_
+save_
+
+save_nef_chemical_shift_list_nmraster
+    _nef_chemical_shift_list.sf_category nef_chemical_shift_list
+    _nef_chemical_shift_list.sf_framecode nef_chemical_shift_list_nmraster
+
+    loop_
+        _nef_chemical_shift.chain_code
+        _nef_chemical_shift.sequence_code
+        _nef_chemical_shift.residue_name
+        _nef_chemical_shift.atom_name
+        _nef_chemical_shift.value
+        _nef_chemical_shift.value_uncertainty
+        _nef_chemical_shift.element
+        _nef_chemical_shift.isotope_number
+
+        A 9 THR N 105.590 0.822 N 15
+        A 9 THR H 7.630 0.822 H 1
+        A 9 THR CB 69.140 0.822 C 13
+        A 9 THR CA 61.400 0.822 C 13
+        A 45 PHE C 174.470 0.830 C 13
+        A 45 PHE N 125.390 0.830 N 15
+        A 45 PHE CA 57.020 0.830 C 13
+        A 45 PHE H 8.830 0.830 H 1
+        A 45 PHE CB 43.760 0.830 C 13
+        A 69 LEU CA 53.890 1.000 C 13
+        A 69 LEU C 175.270 1.000 C 13
+        A 69 LEU CB 44.380 1.000 C 13
+        A 20 SER N 103.400 0.757 N 15
+        A 20 SER CA 57.400 0.757 C 13
+        A 20 SER CB 63.370 0.757 C 13
+        A 20 SER H 7.040 0.757 H 1
+        A 20 SER C 175.670 0.757 C 13
+        A 39 ASP N 120.570 0.708 N 15
+        A 39 ASP H 7.920 0.708 H 1
+        A 39 ASP C 177.090 0.708 C 13
+        A 39 ASP CB 38.450 0.708 C 13
+        A 39 ASP CA 56.060 0.708 C 13
+        A 34 GLU C 177.840 1.000 C 13
+        A 34 GLU CA 55.170 1.000 C 13
+        A 34 GLU H 8.740 1.000 H 1
+        A 34 GLU CB 32.660 1.000 C 13
+        A 34 GLU N 113.870 1.000 N 15
+        A 31 GLN CB 31.650 0.987 C 13
+        A 31 GLN C 172.450 0.987 C 13
+        A 31 GLN N 124.740 0.987 N 15
+        A 31 GLN H 7.610 0.987 H 1
+        A 31 GLN CA 53.660 0.987 C 13
+        A 64 GLU H 9.280 0.937 H 1
+        A 64 GLU N 113.950 0.937 N 15
+        A 64 GLU CA 57.890 0.937 C 13
+        A 64 GLU CB 25.900 0.937 C 13
+        A 64 GLU C 175.250 0.937 C 13
+        A 52 ASP CA 56.960 1.000 C 13
+        A 52 ASP CB 40.850 1.000 C 13
+        A 52 ASP H 8.160 1.000 H 1
+        A 52 ASP C 177.330 1.000 C 13
+        A 52 ASP N 120.030 1.000 N 15
+        A 46 ALA CB 16.570 0.000 C 13
+        A 46 ALA N 132.200 0.000 N 15
+        A 46 ALA C 177.290 0.000 C 13
+        A 46 ALA H 8.810 0.000 H 1
+        A 46 ALA CA 52.540 0.000 C 13
+        A 2 GLN CB 37.410 1.000 C 13
+        A 2 GLN C 174.340 1.000 C 13
+        A 2 GLN CA 54.120 1.000 C 13
+        A 15 LEU CB 47.070 0.993 C 13
+        A 15 LEU N 124.800 0.993 N 15
+        A 15 LEU CA 52.830 0.993 C 13
+        A 15 LEU C 178.070 0.993 C 13
+        A 15 LEU H 8.710 0.993 H 1
+        A 18 GLU C 175.320 1.000 C 13
+        A 18 GLU CB 41.480 1.000 C 13
+        A 18 GLU CA 55.210 1.000 C 13
+        A 62 GLN CA 53.660 1.000 C 13
+        A 62 GLN C 175.970 1.000 C 13
+        A 62 GLN CB 31.650 1.000 C 13
+        A 38 PRO CA 60.220 0.392 C 13
+        A 38 PRO C 178.640 0.392 C 13
+        A 38 PRO H 9.760 0.392 H 1
+        A 38 PRO N 120.830 0.392 N 15
+        A 38 PRO CB 28.280 0.392 C 13
+        A 74 ARG CA 56.460 1.000 C 13
+        A 74 ARG C 176.870 1.000 C 13
+        A 74 ARG CB 30.720 1.000 C 13
+        A 43 LEU CB 45.790 1.000 C 13
+        A 43 LEU N 124.040 1.000 N 15
+        A 43 LEU C 175.290 1.000 C 13
+        A 43 LEU CA 52.980 1.000 C 13
+        A 43 LEU H 8.820 1.000 H 1
+        A 73 LEU N 119.360 0.963 N 15
+        A 73 LEU CB 40.580 0.963 C 13
+        A 73 LEU CA 57.190 0.963 C 13
+        A 73 LEU H 8.010 0.963 H 1
+        A 54 ARG N 119.050 1.000 N 15
+        A 54 ARG CA 54.390 1.000 C 13
+        A 54 ARG CB 32.650 1.000 C 13
+        A 54 ARG H 7.460 1.000 H 1
+        A 54 ARG C 175.350 1.000 C 13
+        A 72 ARG H 8.400 1.000 H 1
+        A 72 ARG CB 31.570 1.000 C 13
+        A 72 ARG N 122.940 1.000 N 15
+        A 72 ARG CA 55.960 1.000 C 13
+        A 72 ARG C 178.890 1.000 C 13
+        A 70 VAL N 126.940 0.957 N 15
+        A 70 VAL H 9.200 0.957 H 1
+        A 70 VAL CB 34.910 0.957 C 13
+        A 70 VAL CA 60.800 0.957 C 13
+        A 35 GLY C 173.960 0.825 C 13
+        A 35 GLY CA 46.080 0.825 C 13
+        A 35 GLY N 108.650 0.825 N 15
+        A 35 GLY H 8.530 0.825 H 1
+        A 32 ASP CA 55.210 0.913 C 13
+        A 32 ASP N 118.110 0.913 N 15
+        A 32 ASP CB 41.480 0.913 C 13
+        A 32 ASP H 8.610 0.913 H 1
+        A 32 ASP C 177.250 0.913 C 13
+        A 7 THR H 8.730 0.807 H 1
+        A 7 THR N 115.400 0.807 N 15
+        A 7 THR CA 60.470 0.807 C 13
+        A 7 THR CB 70.630 0.807 C 13
+        A 7 THR C 176.910 0.807 C 13
+        A 51 GLU C 175.870 0.956 C 13
+        A 51 GLU N 121.450 0.956 N 15
+        A 51 GLU CB 30.720 0.956 C 13
+        A 51 GLU H 8.390 0.956 H 1
+        A 51 GLU CA 56.460 0.956 C 13
+        A 71 LEU CB 41.570 0.941 C 13
+        A 71 LEU C 176.660 0.941 C 13
+        A 71 LEU CA 54.240 0.941 C 13
+        A 65 SER H 7.670 0.379 H 1
+        A 65 SER CA 60.890 0.379 C 13
+        A 65 SER N 114.730 0.379 N 15
+        A 65 SER CB 64.910 0.379 C 13
+        A 65 SER C 172.160 0.379 C 13
+        A 59 TYR N 115.510 0.931 N 15
+        A 59 TYR CA 58.250 0.931 C 13
+        A 59 TYR CB 40.070 0.931 C 13
+        A 59 TYR C 174.700 0.931 C 13
+        A 59 TYR H 7.250 0.931 H 1
+        A 21 ASP N 125.520 0.999 N 15
+        A 21 ASP CA 54.240 0.999 C 13
+        A 21 ASP H 8.530 0.999 H 1
+        A 21 ASP CB 41.570 0.999 C 13
+        A 66 THR H 8.730 0.013 H 1
+        A 66 THR CB 70.080 0.013 C 13
+        A 66 THR N 117.110 0.013 N 15
+        A 66 THR CA 62.340 0.013 C 13
+        A 8 LEU CB 41.970 0.836 C 13
+        A 8 LEU H 9.100 0.836 H 1
+        A 8 LEU CA 57.580 0.836 C 13
+        A 8 LEU N 121.330 0.836 N 15
+        A 8 LEU C 178.800 0.836 C 13
+        A 13 ILE N 115.340 1.000 N 15
+        A 13 ILE CB 42.210 1.000 C 13
+        A 13 ILE H 8.320 1.000 H 1
+        A 13 ILE CA 59.570 1.000 C 13
+        A 13 ILE C 175.220 1.000 C 13
+        A 10 GLY CA 45.460 0.996 C 13
+        A 10 GLY C 174.070 0.996 C 13
+        A 49 GLN CB 30.760 0.000 C 13
+        A 49 GLN H 8.900 0.000 H 1
+        A 49 GLN N 123.220 0.000 N 15
+        A 49 GLN CA 55.080 0.000 C 13
+        A 60 ASN CA 54.120 0.957 C 13
+        A 60 ASN N 115.900 0.957 N 15
+        A 60 ASN CB 37.410 0.957 C 13
+        A 60 ASN H 8.150 0.957 H 1
+        A 11 LYS CA 56.280 1.000 C 13
+        A 11 LYS N 121.600 1.000 N 15
+        A 11 LYS CB 33.200 1.000 C 13
+        A 11 LYS H 7.280 1.000 H 1
+        A 11 LYS C 175.940 1.000 C 13
+        A 28 ALA CB 17.710 0.001 C 13
+        A 28 ALA CA 55.370 0.001 C 13
+        A 28 ALA C 180.300 0.001 C 13
+        A 30 ILE H 8.280 0.848 H 1
+        A 30 ILE C 174.610 0.848 C 13
+        A 30 ILE CA 66.150 0.848 C 13
+        A 30 ILE CB 36.800 0.848 C 13
+        A 30 ILE N 121.080 0.848 N 15
+        A 50 LEU CA 54.930 0.000 C 13
+        A 50 LEU C 177.450 0.000 C 13
+        A 50 LEU CB 42.530 0.000 C 13
+        A 6 LYS CB 35.050 0.986 C 13
+        A 6 LYS C 177.140 0.986 C 13
+        A 6 LYS CA 54.520 0.986 C 13
+        A 6 LYS H 8.820 0.986 H 1
+        A 6 LYS N 127.520 0.986 N 15
+        A 42 ARG CB 31.650 0.993 C 13
+        A 42 ARG C 174.050 0.993 C 13
+        A 42 ARG CA 56.470 0.993 C 13
+        A 42 ARG N 117.720 0.993 N 15
+        A 42 ARG H 7.480 0.993 H 1
+        A 40 GLN CA 55.640 0.998 C 13
+        A 40 GLN H 7.820 0.998 H 1
+        A 40 GLN N 116.780 0.998 N 15
+        A 40 GLN CB 30.140 0.998 C 13
+        A 53 GLY C 174.870 0.998 C 13
+        A 53 GLY CA 45.170 0.998 C 13
+        A 53 GLY H 9.390 0.998 H 1
+        A 53 GLY N 106.660 0.998 N 15
+        A 33 LYS CA 58.050 0.989 C 13
+        A 33 LYS H 7.430 0.989 H 1
+        A 33 LYS CB 34.170 0.989 C 13
+        A 33 LYS N 115.130 0.989 N 15
+        A 33 LYS C 177.870 0.989 C 13
+        A 19 PRO C 175.310 0.899 C 13
+        A 19 PRO N 121.000 0.899 N 15
+        A 19 PRO CA 60.620 0.899 C 13
+        A 19 PRO H 9.300 0.899 H 1
+        A 19 PRO CB 34.230 0.899 C 13
+        A 67 LEU C 175.770 0.035 C 13
+        A 67 LEU CB 44.260 0.035 C 13
+        A 67 LEU CA 53.900 0.035 C 13
+        A 14 THR CA 61.940 0.991 C 13
+        A 14 THR C 173.790 0.991 C 13
+        A 14 THR H 8.710 0.991 H 1
+        A 14 THR CB 69.650 0.991 C 13
+        A 14 THR N 121.520 0.991 N 15
+        A 76 GLY H 7.920 0.859 H 1
+        A 76 GLY N 114.680 0.859 N 15
+        A 76 GLY CA 46.100 0.859 C 13
+        A 75 GLY H 8.450 0.997 H 1
+        A 75 GLY C 173.680 0.997 C 13
+        A 75 GLY N 110.780 0.997 N 15
+        A 75 GLY CA 45.350 0.997 C 13
+        A 29 LYS H 7.850 0.835 H 1
+        A 29 LYS C 180.320 0.835 C 13
+        A 29 LYS N 119.940 0.835 N 15
+        A 29 LYS CB 33.290 0.835 C 13
+        A 29 LYS CA 59.650 0.835 C 13
+        A 48 LYS CA 54.450 0.000 C 13
+        A 48 LYS CB 33.270 0.000 C 13
+        A 48 LYS C 170.540 0.000 C 13
+        A 68 HIS CB 30.530 0.998 C 13
+        A 68 HIS H 9.230 0.998 H 1
+        A 68 HIS N 118.380 0.998 N 15
+        A 68 HIS CA 55.000 0.998 C 13
+        A 37 PRO CB 34.350 0.585 C 13
+        A 37 PRO C 179.040 0.585 C 13
+        A 37 PRO H 8.560 0.585 H 1
+        A 37 PRO CA 62.260 0.585 C 13
+        A 37 PRO N 121.190 0.585 N 15
+        A 3 ILE CB 36.740 0.915 C 13
+        A 3 ILE H 7.250 0.915 H 1
+        A 3 ILE N 118.600 0.915 N 15
+        A 3 ILE CA 62.420 0.915 C 13
+        A 56 LEU N 117.920 0.651 N 15
+        A 56 LEU CB 40.370 0.651 C 13
+        A 56 LEU CA 58.710 0.651 C 13
+        A 56 LEU H 8.140 0.651 H 1
+        A 17 VAL CB 36.400 0.937 C 13
+        A 17 VAL H 8.900 0.937 H 1
+        A 17 VAL CA 58.430 0.937 C 13
+        A 17 VAL N 117.210 0.937 N 15
+        A 12 THR N 120.440 0.995 N 15
+        A 12 THR CB 69.910 0.995 C 13
+        A 12 THR CA 62.390 0.995 C 13
+        A 12 THR H 8.650 0.995 H 1
+        A 12 THR C 175.920 0.995 C 13
+        A 44 ILE CA 58.980 0.944 C 13
+        A 44 ILE CB 41.420 0.944 C 13
+        A 44 ILE N 121.920 0.944 N 15
+        A 44 ILE C 176.060 0.944 C 13
+        A 44 ILE H 9.030 0.944 H 1
+        A 57 SER C 178.310 0.419 C 13
+        A 57 SER CB 62.530 0.419 C 13
+        A 57 SER CA 61.080 0.419 C 13
+        A 58 ASP C 177.400 0.747 C 13
+        A 58 ASP N 124.190 0.747 N 15
+        A 58 ASP H 7.930 0.747 H 1
+        A 58 ASP CA 57.180 0.747 C 13
+        A 58 ASP CB 40.100 0.747 C 13
+        A 63 LYS N 120.300 0.963 N 15
+        A 63 LYS C 175.810 0.963 C 13
+        A 63 LYS CA 57.790 0.963 C 13
+        A 63 LYS CB 32.650 0.963 C 13
+        A 63 LYS H 8.490 0.963 H 1
+        A 16 GLU H 8.580 0.934 H 1
+        A 16 GLU N 123.490 0.934 N 15
+        A 16 GLU CA 57.805 0.934 C 13
+        A 16 GLU CB 29.535 0.934 C 13
+        A 16 GLU C 175.860 0.934 C 13
+        A 55 THR N 108.400 0.694 N 15
+        A 55 THR CB 72.260 0.694 C 13
+        A 55 THR C 176.560 0.694 C 13
+        A 55 THR CA 59.690 0.694 C 13
+        A 55 THR H 8.730 0.694 H 1
+        A 47 GLY H 8.130 0.001 H 1
+        A 47 GLY N 102.340 0.001 N 15
+        A 47 GLY CA 45.350 0.001 C 13
+        A 36 ILE N 119.880 0.901 N 15
+        A 36 ILE CA 57.750 0.901 C 13
+        A 36 ILE C 176.750 0.901 C 13
+        A 36 ILE H 6.150 0.901 H 1
+        A 36 ILE CB 40.580 0.901 C 13
+    stop_
+save_
+

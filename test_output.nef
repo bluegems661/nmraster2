@@ -1,0 +1,87 @@
+data_nmraster_assignment
+
+save_nef_molecular_system
+    _nef_molecular_system.sf_framecode nef_molecular_system
+    _nef_molecular_system.sf_category nef_molecular_system
+
+    loop_
+        _nef_sequence.index
+        _nef_sequence.chain_code
+        _nef_sequence.sequence_code
+        _nef_sequence.residue_name
+        _nef_sequence.linking
+        _nef_sequence.residue_variant
+
+        1 A 1 MET start '.'
+        2 A 2 GLN middle '.'
+        3 A 3 ILE middle '.'
+        4 A 4 PHE middle '.'
+        5 A 5 VAL middle '.'
+        6 A 6 LYS middle '.'
+        7 A 7 THR middle '.'
+        8 A 8 LEU middle '.'
+        9 A 9 THR middle '.'
+        10 A 10 GLY end '.'
+    stop_
+save_
+
+save_nef_chemical_shift_list_nmraster
+    _nef_chemical_shift_list.sf_framecode nef_chemical_shift_list_nmraster
+    _nef_chemical_shift_list.sf_category nef_chemical_shift_list
+
+    loop_
+        _nef_chemical_shift.chain_code
+        _nef_chemical_shift.sequence_code
+        _nef_chemical_shift.residue_name
+        _nef_chemical_shift.atom_name
+        _nef_chemical_shift.value
+        _nef_chemical_shift.value_uncertainty
+        _nef_chemical_shift.element
+        _nef_chemical_shift.isotope_number
+
+        A 4 PHE C 175.320 0.000 C 13
+        A 4 PHE N 118.110 0.000 N 15
+        A 4 PHE CA 55.210 0.000 C 13
+        A 4 PHE CB 41.480 0.000 C 13
+        A 4 PHE H 8.610 0.000 H 1
+        A 8 LEU CB 41.970 0.000 C 13
+        A 8 LEU N 121.330 0.000 N 15
+        A 8 LEU H 9.100 0.000 H 1
+        A 8 LEU CA 57.580 0.000 C 13
+        A 8 LEU C 178.800 0.000 C 13
+        A 3 ILE CA 59.570 0.002 C 13
+        A 3 ILE H 8.320 0.002 H 1
+        A 3 ILE CB 42.210 0.002 C 13
+        A 3 ILE N 115.340 0.002 N 15
+        A 3 ILE C 172.450 0.002 C 13
+        A 5 VAL CA 60.620 0.000 C 13
+        A 5 VAL H 9.300 0.000 H 1
+        A 5 VAL CB 34.230 0.000 C 13
+        A 5 VAL C 174.870 0.000 C 13
+        A 5 VAL N 121.000 0.000 N 15
+        A 2 GLN CA 55.080 0.044 C 13
+        A 2 GLN CB 30.760 0.044 C 13
+        A 2 GLN H 8.900 0.044 H 1
+        A 2 GLN C 175.920 0.044 C 13
+        A 2 GLN N 123.220 0.044 N 15
+        A 7 THR CA 60.470 0.000 C 13
+        A 7 THR H 8.730 0.000 H 1
+        A 7 THR N 115.400 0.000 N 15
+        A 7 THR C 176.910 0.000 C 13
+        A 7 THR CB 70.630 0.000 C 13
+        A 6 LYS CA 54.520 0.050 C 13
+        A 6 LYS CB 35.050 0.050 C 13
+        A 6 LYS H 8.820 0.050 H 1
+        A 6 LYS N 127.520 0.050 N 15
+        A 6 LYS C 177.140 0.050 C 13
+        A 10 GLY CA 45.460 0.000 C 13
+        A 10 GLY H 7.810 0.000 H 1
+        A 10 GLY N 108.890 0.000 N 15
+        A 9 THR N 105.590 0.000 N 15
+        A 9 THR H 7.630 0.000 H 1
+        A 9 THR CB 69.140 0.000 C 13
+        A 9 THR C 175.520 0.000 C 13
+        A 9 THR CA 61.400 0.000 C 13
+    stop_
+save_
+

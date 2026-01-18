@@ -1,0 +1,119 @@
+# Threonine (T) - Branched hydroxyl sidechain
+
+[amino_acid]
+code = "THR"
+three_letter = "Thr"
+one_letter = "T"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HA"
+element = "H"
+attached_to = "CA"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Sidechain
+[[atoms]]
+name = "CB"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HB"
+element = "H"
+attached_to = "CB"
+
+[[atoms]]
+name = "OG1"
+element = "O"
+
+[[atoms]]
+name = "HG1"
+element = "H"
+attached_to = "OG1"
+
+[[atoms]]
+name = "CG2"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HG2%"
+element = "H"
+attached_to = "CG2"
+equivalent_group = "HG2"
+multiplicity = 3
+equivalent_atoms = ["HG21", "HG22", "HG23"]
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "CB"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "OG1"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "CG2"
+
+[[bonds]]
+atom1 = "OG1"
+atom2 = "HG1"
+
+[[bonds]]
+atom1 = "CG2"
+atom2 = "HG2%"
+
+# Chi angles
+[[chi_angles]]
+name = "chi1"
+atoms = ["N", "CA", "CB", "OG1"]

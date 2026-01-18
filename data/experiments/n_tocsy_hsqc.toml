@@ -1,0 +1,33 @@
+# 3D 15N-TOCSY-HSQC - Through-bond proton correlations
+
+[experiment]
+name = "N-TOCSY-HSQC"
+full_name = "3D 15N-TOCSY-HSQC"
+minimum_labeling = "N15"
+
+[[dimensions]]
+index = 0
+nucleus = "H"
+isotope = 1
+atom_selection = { element = "H" }
+residue_offset = "intra"
+transfer_type = "tocsy"
+
+[[dimensions]]
+index = 1
+nucleus = "N"
+isotope = 15
+atom_selection = { specific = ["N"] }
+residue_offset = "intra"
+transfer_type = "onebond"
+
+[[dimensions]]
+index = 2
+nucleus = "H"
+isotope = 1
+atom_selection = { specific = ["H"] }
+residue_offset = "intra"
+transfer_type = "onebond"
+
+[magnetization_pathway]
+steps = ["H", "H", "N", "H"]

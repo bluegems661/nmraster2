@@ -1,0 +1,11 @@
+[package]
+name = "nmraster-io"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "I/O support for NMR file formats (NEF, NMR-STAR, peak lists)"
+
+[dependencies]
+nmraster-core = { path = "../nmraster-core" }
+thiserror.workspace = true

@@ -1,0 +1,25 @@
+# 2D 13C-HSQC - Sidechain anchor spectrum
+
+[experiment]
+name = "C-HSQC"
+full_name = "2D 13C-HSQC"
+minimum_labeling = "C13"
+
+[[dimensions]]
+index = 0
+nucleus = "H"
+isotope = 1
+atom_selection = { element = "H" }
+residue_offset = "intra"
+transfer_type = "onebond"
+
+[[dimensions]]
+index = 1
+nucleus = "C"
+isotope = 13
+atom_selection = { element = "C" }
+residue_offset = "intra"
+transfer_type = "onebond"
+
+[magnetization_pathway]
+steps = ["H", "C", "H"]

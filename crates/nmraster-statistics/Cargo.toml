@@ -1,0 +1,25 @@
+[package]
+name = "nmraster-statistics"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "BMRB-derived chemical shift statistics and KDE engine"
+
+[dependencies]
+nmraster-core = { path = "../nmraster-core" }
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+parquet.workspace = true
+arrow.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+ndarray.workspace = true
+rand.workspace = true
+rand_distr.workspace = true
+bincode.workspace = true
+chrono.workspace = true
+
+[dev-dependencies]
+tempfile = "3.8"

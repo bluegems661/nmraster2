@@ -1,0 +1,13 @@
+[package]
+name = "nmraster-topology"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Amino acid topology definitions for NMrASTER"
+
+[dependencies]
+nmraster-core = { path = "../nmraster-core" }
+serde.workspace = true
+toml.workspace = true
+thiserror.workspace = true

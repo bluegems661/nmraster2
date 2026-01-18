@@ -1,0 +1,43 @@
+[package]
+name = "nmraster-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Command-line interface for NMrASTER"
+
+[[bin]]
+name = "nmraster"
+path = "src/main.rs"
+
+[[bin]]
+name = "train_kde_models"
+path = "../../scripts/train_kde_models.rs"
+
+[[bin]]
+name = "validate_kde_models"
+path = "../../scripts/validate_kde_models.rs"
+
+[[bin]]
+name = "test_spin_system_typing"
+path = "../../scripts/test_spin_system_typing.rs"
+
+[dependencies]
+nmraster-core = { path = "../nmraster-core" }
+nmraster-io = { path = "../nmraster-io" }
+nmraster-inference = { path = "../nmraster-inference" }
+nmraster-statistics = { path = "../nmraster-statistics" }
+nmraster-experiments = { path = "../nmraster-experiments" }
+nmraster-topology = { path = "../nmraster-topology" }
+thiserror.workspace = true
+clap = { version = "4", features = ["derive", "cargo"] }
+anyhow = "1"
+indicatif = "0.17"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+reqwest.workspace = true
+tokio = { version = "1", features = ["rt", "rt-multi-thread"] }
+rand.workspace = true

@@ -1,0 +1,79 @@
+# Alanine (A) - Simple methyl sidechain
+
+[amino_acid]
+code = "ALA"
+three_letter = "Ala"
+one_letter = "A"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HA"
+element = "H"
+attached_to = "CA"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Sidechain - methyl group
+[[atoms]]
+name = "CB"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HB%"
+element = "H"
+attached_to = "CB"
+equivalent_group = "HB"
+multiplicity = 3
+equivalent_atoms = ["HB1", "HB2", "HB3"]
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "CB"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB%"

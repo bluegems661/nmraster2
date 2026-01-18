@@ -1,0 +1,29 @@
+## Performance Issue Analysis
+
+The hang occurs during PeakGraphBuilder.build() at one of these steps:
+
+1. **Affinity Matrix Computation** (lines 120-124)
+   - compute_ss_affinity: O(n²) over all peaks
+   - compute_atom_affinity: O(n²) with dimension matching
+
+2. **Experiment Mapping** (lines 104-118)
+   - Reconstructs ExperimentId from name hash
+   - Searches experiments.values() for each peak
+   - Could fail if experiment names don't match
+
+## Root Cause Hypothesis
+
+The `exp_map` HashMap at line 104-118 is likely returning empty results because:
+- Peak has ExperimentId from peak list (e.g., experiment_0)
+- ExperimentDefinition has name from TOML (e.g., "HSQC")
+- The hash-based ExperimentId matching fails
+
+This causes `experiments.get(&peak_i.id)` to return None, and the affinity computation returns 0.0 for all pairs, but it still needs to check ALL n² pairs.
+
+## Solution
+
+Instead of using hash-based ExperimentId matching, we should:
+1. Pass the experiment mapping directly from CLI
+2. Or use experiment names consistently throughout
+
+For now, the 3-peak test worked because it's only 9 comparisons. With 10+ peaks, it becomes prohibitively slow even though each comparison is cheap.

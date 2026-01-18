@@ -1,0 +1,175 @@
+# Glutamine (Q) - Amide sidechain
+
+[amino_acid]
+code = "GLN"
+three_letter = "Gln"
+one_letter = "Q"
+
+# Backbone atoms
+[[atoms]]
+name = "N"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "H"
+element = "H"
+attached_to = "N"
+
+[[atoms]]
+name = "CA"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HA"
+element = "H"
+attached_to = "CA"
+
+[[atoms]]
+name = "C"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "O"
+element = "O"
+
+# Sidechain
+[[atoms]]
+name = "CB"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HB2"
+element = "H"
+attached_to = "CB"
+stereo_partner = "HB3"
+
+[[atoms]]
+name = "HB3"
+element = "H"
+attached_to = "CB"
+stereo_partner = "HB2"
+
+[[atoms]]
+name = "CG"
+element = "C"
+hybridization = "sp3"
+
+[[atoms]]
+name = "HG2"
+element = "H"
+attached_to = "CG"
+stereo_partner = "HG3"
+
+[[atoms]]
+name = "HG3"
+element = "H"
+attached_to = "CG"
+stereo_partner = "HG2"
+
+[[atoms]]
+name = "CD"
+element = "C"
+hybridization = "sp2"
+
+[[atoms]]
+name = "OE1"
+element = "O"
+
+[[atoms]]
+name = "NE2"
+element = "N"
+hybridization = "sp2"
+
+[[atoms]]
+name = "HE21"
+element = "H"
+attached_to = "NE2"
+stereo_partner = "HE22"
+
+[[atoms]]
+name = "HE22"
+element = "H"
+attached_to = "NE2"
+stereo_partner = "HE21"
+
+# Bonds
+[[bonds]]
+atom1 = "N"
+atom2 = "H"
+
+[[bonds]]
+atom1 = "N"
+atom2 = "CA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "HA"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "C"
+
+[[bonds]]
+atom1 = "CA"
+atom2 = "CB"
+
+[[bonds]]
+atom1 = "C"
+atom2 = "O"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB2"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "HB3"
+
+[[bonds]]
+atom1 = "CB"
+atom2 = "CG"
+
+[[bonds]]
+atom1 = "CG"
+atom2 = "HG2"
+
+[[bonds]]
+atom1 = "CG"
+atom2 = "HG3"
+
+[[bonds]]
+atom1 = "CG"
+atom2 = "CD"
+
+[[bonds]]
+atom1 = "CD"
+atom2 = "OE1"
+
+[[bonds]]
+atom1 = "CD"
+atom2 = "NE2"
+
+[[bonds]]
+atom1 = "NE2"
+atom2 = "HE21"
+
+[[bonds]]
+atom1 = "NE2"
+atom2 = "HE22"
+
+# Chi angles
+[[chi_angles]]
+name = "chi1"
+atoms = ["N", "CA", "CB", "CG"]
+
+[[chi_angles]]
+name = "chi2"
+atoms = ["CA", "CB", "CG", "CD"]
+
+[[chi_angles]]
+name = "chi3"
+atoms = ["CB", "CG", "CD", "OE1"]
